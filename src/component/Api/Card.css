@@ -1,0 +1,13 @@
+.container_image{
+    width: 100%;
+    background-color: gray;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap; 
+}
+
+.container_image img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
